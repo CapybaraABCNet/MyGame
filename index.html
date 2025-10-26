@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>MyGame by CapybaraABC.NET</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        <div class="game-box">
+            <h1>My Game (Моя игра)</h1>
+            <p>Игра где ты вводишь имя своих персонажей и номер истории, а игра выдаёт тебе историю с именами персонажей</p>
+            <h3>Привет! Это игра `My Game`, введи здесь имена своих персонажей, вводи номер историй и читай историю с ними!</h3>
+            <p>Здесь имя 1 персонажа</p>
+            <input type="text" id="NameOne">
+            <p>Здесь имя второго персонажа</p>
+            <input type="text" id="NameTwo">
+            <p>Здесь имя третьего персонажа</p>
+            <input type="text" id="NameThree">
+            <p>Здесь номер истории (от 1 до 20)</p>
+            <input type="number" id="NumberStory">
+            <p></p>
+            <button onclick="Result()">Показать результат</button>
+            <p>Здесь будет твоя история</p>
+            <h3 id="TheStory"></h3>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
